@@ -1,0 +1,1 @@
+Welcome to pymc-examples. This wiki page is closely tied to the [example updating project](https://github.com/pymc-devs/pymc-examples/projects/1). You should also consider reading the [contributing guide](https://github.com/pymc-devs/pymc-examples/blob/main/CONTRIBUTING.md)
