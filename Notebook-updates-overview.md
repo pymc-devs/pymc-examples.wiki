@@ -10,6 +10,7 @@ To be in a column different than "To Do", a notebook must follow all the recomme
 * Only use `pm.Deterministic` is you are interested in the variable. If it's not used afterwards in the notebook, you should not store it.
 * Unless specifically working on convergence issues, run multiple chains and make sure there are no clear convergence issues.
 * Check for deprecated PyMC3 arguments when constructing models.
+* Check that all plots are correctly labeled. If this requires a lot of manual work, see if ArviZ can help.
 
 ### ArviZ related
 * Use named coords and dims already within PyMC3. If they are not used, explain why in the respective issue.
