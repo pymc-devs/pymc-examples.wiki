@@ -11,6 +11,7 @@ To be in a column different than "To Do", a notebook must follow all the recomme
 * Unless specifically working on convergence issues, run multiple chains and make sure there are no clear convergence issues.
 * Check for deprecated PyMC3 arguments when constructing models.
 * Check that all plots are correctly labeled. If this requires a lot of manual work, see if ArviZ can help.
+* Make sure all the links in the notebook work. https://github.com/pymc-devs/pymc-examples/issues/165 has a list of know issues that don't work anymore.
 
 ### ArviZ related
 * Use named coords and dims already within PyMC3. If they are not used, explain why in the respective issue.
