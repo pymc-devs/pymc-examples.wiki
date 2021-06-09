@@ -13,7 +13,7 @@ To be in a column different than "To Do", a notebook must follow all the recomme
 * Check that all plots are correctly labeled. If this requires a lot of manual work, see if ArviZ can help.
 * Make sure all the links in the notebook work. https://github.com/pymc-devs/pymc-examples/issues/165 has a list of know issues that don't work anymore.
 
-### ArviZ related
+### ArviZ and other external dependencies: bambi, sunode? related
 * Use named coords and dims already within PyMC3. If they are not used, explain why in the respective issue.
 * Use `return_inferencedata=True`. If it can't be used, consider opening an issue on the main pymc3 repo so we can fix this before making `InferenceData` the default return or comment in the respective issue.
 * Add data to `InferenceData` as it's generated. You can use `InferenceData.extend`,
@@ -22,6 +22,7 @@ To be in a column different than "To Do", a notebook must follow all the recomme
   * A key advantage of xarray is automatic broadcasting. Use this feature to work with samples until the very end.
   * You may also want to consider creating a "trace" for convenience and code conciseness. You can do so from an `InferenceData` called `idata` with `trace = idata.posterior` optionally also add `.stack(sample=("chain", "draw"))`
   * Don't be afraid to submit the PR early (again, once you have started working, it's never too early to submit a PR) and ask for help.
+* Make sure `pymc3.glm` module is not used, and that bambi is used instead. The GLM module has been deprecated and will be removed in `v4`.
 
 ### Best practices
 Make sure the notebook follows all the recommendations in "General Updates" **and** "ArviZ" section.
