@@ -28,6 +28,10 @@ To be in a column different than "To Do", a notebook must follow all the recomme
 Make sure the notebook follows all the recommendations in "General Updates" **and** "ArviZ" section.
 
 ### v4
-Adapt and run the notebook on pymc3>=4.0.
-See the upgrade guide for guidance on upgrading (page still in construction,
-for now follow [pymc3#4515](https://github.com/pymc-devs/pymc3/issues/4515))
+* Make sure the notebook runs with pymc>=4.0.beta and that there are no deprecation nor future warnings. 
+* Make sure the notebook follows all points in https://docs.pymc.io/en/latest/contributing/jupyter_style.html
+
+**Useful references**
+* Upgrade guide (in construction) for guidance on upgrading,
+  for now follow [pymc3#4515](https://github.com/pymc-devs/pymc3/issues/4515)
+* Release notes: https://github.com/pymc-devs/pymc/blob/main/RELEASE-NOTES.md
