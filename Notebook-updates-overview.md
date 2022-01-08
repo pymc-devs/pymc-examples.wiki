@@ -27,8 +27,19 @@ To be in a column different than "To Do", a notebook must follow all the recomme
 ### Best practices
 Make sure the notebook follows all the recommendations in "General Updates" **and** "ArviZ" section.
 
-### v4
-* Make sure the notebook runs with pymc>=4.0.beta and that there are no deprecation nor future warnings. 
+### v4 (auto)
+Notebooks have been executed with v4 automatically after using `scripts/rerun.py` but might need both code and content updated
+to update to new v4 features and to comply with the style guide.
+
+### Done
+* Make sure the notebook runs with the latest available pymc>=4 beta release and that there are no deprecation nor future warnings
+  * Make sure it uses new v4 features where available. i.e. 
+    - better InferenceData integration
+    - better `size` support for multidimensional variables
+    - no further need for "model factories" variable shapes can now be modified and then still refit the model
+    - improved mixtures and censored distributions
+    - ...
+  * Make sure the notebook is reviewed by multiple people familiar with v4 updates
 * Make sure the notebook follows all points in https://docs.pymc.io/en/latest/contributing/jupyter_style.html
 
 **Useful references**
