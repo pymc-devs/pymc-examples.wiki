@@ -24,12 +24,16 @@ To be in a column different than "To Do", a notebook must follow all the recomme
   * Don't be afraid to submit the PR early (again, once you have started working, it's never too early to submit a PR) and ask for help.
 * Make sure `pymc3.glm` module is not used, and that bambi is used instead. The GLM module has been deprecated and will be removed in `v4`.
 
-### Best practices
+### Best practices (v3)
 Make sure the notebook follows all the recommendations in "General Updates" **and** "ArviZ" section.
 
 ### v4 (auto)
-Notebooks have been executed with v4 automatically after using `scripts/rerun.py` but might need both code and content updated
+Notebooks have been executed with v4 (i.e. automatically after using `scripts/rerun.py`) but might need both code and content updated
 to update to new v4 features and to comply with the style guide.
+
+### Book style
+* Make sure the notebook follows all points in https://docs.pymc.io/en/latest/contributing/jupyter_style.html
+* Read (or watch the video) at https://pymc-data-umbrella.xyz/en/latest/webinars/contributing_to_documentation/index.html for a reference on other useful changes to do to the notebooks
 
 ### Done
 * Make sure the notebook runs with the latest available pymc>=4 beta release and that there are no deprecation nor future warnings
@@ -40,7 +44,7 @@ to update to new v4 features and to comply with the style guide.
     - improved mixtures and censored distributions
     - ...
   * Make sure the notebook is reviewed by multiple people familiar with v4 updates
-* Make sure the notebook follows all points in https://docs.pymc.io/en/latest/contributing/jupyter_style.html
+
 
 **Useful references**
 * Upgrade guide (in construction) for guidance on upgrading,
